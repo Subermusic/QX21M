@@ -1,4 +1,4 @@
-![QX21M](Изображение%20PNG.png)
+![QX21M](QX21M%20PNG.png)
 
 # QX21M — QUANTUM X
 
