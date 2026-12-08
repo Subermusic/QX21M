@@ -1,3 +1,5 @@
+![QX21M](Изображение PNG.png)
+
 # QX21M — QUANTUM X
 
 **21M — PoS + BFT + ML-DSA**
